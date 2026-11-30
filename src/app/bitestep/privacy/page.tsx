@@ -44,7 +44,8 @@ export default function BitestepPrivacyPage() {
           <ul>
             <li>The tasks you type, their steps and time estimates.</li>
             <li>When you finished each step, used for your history and streak.</li>
-            <li>Your preferences, such as the detail level you last chose.</li>
+            <li>Your preferences, such as your default detail level.</li>
+            <li>Whether Bitestep Pro is active, and its expiry date if it has one.</li>
           </ul>
 
           <h3 className={styles.h}>
@@ -82,15 +83,26 @@ export default function BitestepPrivacyPage() {
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>5.</span>Third parties
+            <span className={styles.num}>5.</span>Purchases
           </h3>
           <p>
-            Bitestep contains no analytics, advertising, tracking or crash-reporting services and
-            no third-party SDKs. The app makes no network requests of its own.
+            Bitestep Pro is bought through Apple&apos;s In-App Purchase. Apple handles the payment
+            and your account details; we do not receive your name, email address or card number.
+            The app asks Apple whether Pro is active and keeps that answer on your device.
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>6.</span>Features provided by Apple
+            <span className={styles.num}>6.</span>Third parties
+          </h3>
+          <p>
+            Bitestep contains no analytics, advertising, tracking or crash-reporting services and
+            no third-party SDKs. Bitestep sends your tasks to no one. Purchases need a connection:
+            Apple&apos;s StoreKit contacts the App Store to show prices, complete purchases and
+            restore them.
+          </p>
+
+          <h3 className={styles.h}>
+            <span className={styles.num}>7.</span>Features provided by Apple
           </h3>
           <ul>
             <li>
@@ -109,7 +121,7 @@ export default function BitestepPrivacyPage() {
           </ul>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>7.</span>Deleting your data
+            <span className={styles.num}>8.</span>Deleting your data
           </h3>
           <p>
             Deleting a task in the app removes its title and steps. A record that a step was
@@ -118,12 +130,12 @@ export default function BitestepPrivacyPage() {
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>8.</span>Children
+            <span className={styles.num}>9.</span>Children
           </h3>
           <p>Bitestep does not collect data from anyone, including children.</p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>9.</span>Changes to this policy
+            <span className={styles.num}>10.</span>Changes to this policy
           </h3>
           <p>
             If this policy changes, the date at the top of this page changes with it. Bitestep will
@@ -131,8 +143,12 @@ export default function BitestepPrivacyPage() {
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>10.</span>Contact
+            <span className={styles.num}>11.</span>Contact
           </h3>
+          <p>
+            If you email us, for example with Send feedback, we receive your email address and what
+            you write, and use them only to reply and to improve the app.
+          </p>
           <div className={styles.contactCard}>
             <h4>For privacy questions</h4>
             <dl>
