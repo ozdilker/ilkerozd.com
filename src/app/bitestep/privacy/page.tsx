@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     'Bitestep has no server and no accounts. Your tasks stay on your device and no personal data is collected.',
 };
 
-const UPDATED = 'November 28, 2026';
+const UPDATED = 'November 30, 2026';
 
 export default function BitestepPrivacyPage() {
   return (
@@ -73,7 +73,16 @@ export default function BitestepPrivacyPage() {
           </ul>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>4.</span>Third parties
+            <span className={styles.num}>4.</span>Widgets
+          </h3>
+          <p>
+            If you add a Bitestep widget, it shows your current step on your Home Screen or Lock
+            Screen. It reads the data on your device and sends nothing anywhere. Anyone who can see
+            that screen may be able to read the step.
+          </p>
+
+          <h3 className={styles.h}>
+            <span className={styles.num}>5.</span>Third parties
           </h3>
           <p>
             Bitestep contains no analytics, advertising, tracking or crash-reporting services and
@@ -81,7 +90,7 @@ export default function BitestepPrivacyPage() {
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>5.</span>Features provided by Apple
+            <span className={styles.num}>6.</span>Features provided by Apple
           </h3>
           <ul>
             <li>
@@ -100,7 +109,7 @@ export default function BitestepPrivacyPage() {
           </ul>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>6.</span>Deleting your data
+            <span className={styles.num}>7.</span>Deleting your data
           </h3>
           <p>
             Deleting a task in the app removes its title and steps. A record that a step was
@@ -109,12 +118,12 @@ export default function BitestepPrivacyPage() {
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>7.</span>Children
+            <span className={styles.num}>8.</span>Children
           </h3>
           <p>Bitestep does not collect data from anyone, including children.</p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>8.</span>Changes to this policy
+            <span className={styles.num}>9.</span>Changes to this policy
           </h3>
           <p>
             If this policy changes, the date at the top of this page changes with it. Bitestep will
@@ -122,7 +131,7 @@ export default function BitestepPrivacyPage() {
           </p>
 
           <h3 className={styles.h}>
-            <span className={styles.num}>9.</span>Contact
+            <span className={styles.num}>10.</span>Contact
           </h3>
           <div className={styles.contactCard}>
             <h4>For privacy questions</h4>
