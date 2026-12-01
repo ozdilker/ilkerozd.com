@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'Ozet app privacy policy and terms of use.',
 };
 
-const UPDATED = 'October 7, 2026';
+const UPDATED = 'December 1, 2026';
 
 export default function LegalPage() {
   return (
@@ -81,9 +81,20 @@ export default function LegalPage() {
                   <td>Via the App Store / Google Play</td>
                   <td>To unlock Ozet Plus access</td>
                 </tr>
+                <tr>
+                  <td>Usage and error records</td>
+                  <td>Created by the app and server when you try to make a summary</td>
+                  <td>To find and fix errors, and to monitor the service and its cost</td>
+                </tr>
               </tbody>
             </table>
           </div>
+          <p>
+            Usage and error records contain: the result or error code, source type, character
+            count, summary length, plan, duration, the model used and processing volume, and the
+            date. They are linked to your account; the content itself, file names, video titles and
+            links are not written to these records.
+          </p>
           <p>
             <strong>We don&apos;t collect payment information.</strong> Your card number never
             reaches Ozet&apos;s servers — subscription payments are processed entirely by Apple
@@ -110,16 +121,13 @@ export default function LegalPage() {
             <span className={styles.num}>3.</span>Sharing with third parties
           </h3>
           <p>
-            To generate a summary, the relevant part of the content you upload (PDF text, video
-            captions, or photos of your notes, Ozet Plus only) is sent to one of the following subprocessors for the duration of
-            that summarization request:
+            To generate a summary, the content you upload (PDF text or file, video captions, and
+            on Ozet Plus also photos of your notes) is sent to our summarization model provider for
+            the duration of that request. The subprocessors we use are:
           </p>
           <ul>
             <li>
-              <strong>On the free plan:</strong> Groq (summarization model provider)
-            </li>
-            <li>
-              <strong>On the Ozet Plus plan:</strong> Anthropic (Claude model provider)
+              <strong>Anthropic:</strong> the Claude summarization model (free plan and Ozet Plus)
             </li>
             <li>
               <strong>Supabase:</strong> the database infrastructure where account and summary
@@ -146,7 +154,7 @@ export default function LegalPage() {
             account yourself at any time from within the app, using the &quot;Delete account&quot;
             option on the Profile screen — this permanently removes your account and all of your
             summaries. You can also reach us at the contact address below to request this
-            instead.
+            instead. Usage and error records are deleted together with your account.
           </p>
 
           <h3 className={styles.h}>

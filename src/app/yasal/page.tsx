@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'Özet uygulaması gizlilik politikası ve kullanım şartları.',
 };
 
-const GUNCELLEME = '7 Ekim 2026';
+const GUNCELLEME = '1 Aralık 2026';
 
 export default function YasalPage() {
   return (
@@ -75,9 +75,20 @@ export default function YasalPage() {
                   <td>App Store / Google Play üzerinden</td>
                   <td>Özet Plus erişimini açmak</td>
                 </tr>
+                <tr>
+                  <td>Kullanım ve hata kayıtları</td>
+                  <td>Özet çıkarmayı denediğinde uygulama ve sunucu üretir</td>
+                  <td>Hataları bulup gidermek, hizmeti ve maliyetini izlemek</td>
+                </tr>
               </tbody>
             </table>
           </div>
+          <p>
+            Kullanım ve hata kayıtlarında şunlar tutulur: sonuç ya da hata kodu, kaynak türü,
+            karakter sayısı, özet uzunluğu, plan, süre, kullanılan model ve işlem miktarı, tarih.
+            Bu kayıtlar hesabınla ilişkilendirilir; içeriğin kendisi, dosya adı, video başlığı ve
+            linki bu kayıtlara yazılmaz.
+          </p>
           <p>
             <strong>Ödeme bilgisi toplamayız.</strong> Kart numaran hiçbir zaman Özet
             sunucularına ulaşmaz — abonelik ödemeleri tamamen Apple veya Google tarafından
@@ -104,15 +115,13 @@ export default function YasalPage() {
             <span className={styles.num}>3.</span>Üçüncü taraflarla paylaşım
           </h3>
           <p>
-            Özeti üretebilmek için yüklediğin içeriğin (PDF metni, video altyazısı veya notlarının fotoğrafı, yalnızca Özet Plus) ilgili
-            bölümü, o özetleme isteği süresince aşağıdaki alt işlemcilerden birine gönderilir:
+            Özeti üretebilmek için yüklediğin içerik (PDF metni ya da dosyası, video altyazısı, Özet
+            Plus&apos;ta ayrıca notlarının fotoğrafı) o özetleme isteği süresince özetleme modeli
+            sağlayıcımıza gönderilir. Kullandığımız alt işlemciler:
           </p>
           <ul>
             <li>
-              <strong>Ücretsiz planda:</strong> Groq (özetleme modeli sağlayıcısı)
-            </li>
-            <li>
-              <strong>Özet Plus planında:</strong> Anthropic (Claude modeli sağlayıcısı)
+              <strong>Anthropic:</strong> Claude özetleme modeli (ücretsiz plan ve Özet Plus)
             </li>
             <li>
               <strong>Supabase:</strong> hesap ve özet verilerinin saklandığı veritabanı altyapısı
@@ -136,7 +145,8 @@ export default function YasalPage() {
             çıkan özet metni kaydedilir. Hesabını uygulama içinden, Profil
             ekranındaki &quot;Hesabı sil&quot; seçeneğiyle istediğin an kendin silebilirsin; bu
             işlem hesabını ve tüm özetlerini kalıcı olarak kaldırır. Bunun yerine aşağıdaki
-            iletişim adresinden bize ulaşarak da talep edebilirsin.
+            iletişim adresinden bize ulaşarak da talep edebilirsin. Kullanım ve hata kayıtları da
+            hesabınla birlikte silinir.
           </p>
 
           <h3 className={styles.h}>
