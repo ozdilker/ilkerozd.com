@@ -5,7 +5,7 @@ import { NextResponse, type NextRequest } from 'next/server';
  * /Orbit/Privacy gibi büyük harfle yazarsa küçük harfli adrese yönlendirir.
  * Yeni bir uygulama eklendiğinde adını APP_PREFIXES'a eklemek yeterli.
  */
-const APP_PREFIXES = ['/orbit', '/bitestep'];
+const APP_PREFIXES = ['/orbit', '/bitestep', '/hermes'];
 
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
@@ -26,5 +26,8 @@ export const config = {
     '/Bitestep',
     '/Bitestep/:path*',
     '/bitestep/:path*',
+    '/Hermes',
+    '/Hermes/:path*',
+    '/hermes/:path*',
   ],
 };
