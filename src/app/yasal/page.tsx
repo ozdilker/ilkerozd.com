@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'Özet uygulaması gizlilik politikası ve kullanım şartları.',
 };
 
-const GUNCELLEME = '1 Aralık 2026';
+const GUNCELLEME = '12 Aralık 2026';
 
 export default function YasalPage() {
   return (
@@ -117,7 +117,8 @@ export default function YasalPage() {
           <p>
             Özeti üretebilmek için yüklediğin içerik (PDF metni ya da dosyası, video altyazısı, Özet
             Plus&apos;ta ayrıca notlarının fotoğrafı) o özetleme isteği süresince özetleme modeli
-            sağlayıcımıza gönderilir. Kullandığımız alt işlemciler:
+            sağlayıcımıza gönderilir. Sınav sorusu istediğinde özet metni de aynı sağlayıcıya
+            (Anthropic) gönderilir. Kullandığımız alt işlemciler:
           </p>
           <ul>
             <li>

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: 'Ozet app privacy policy and terms of use.',
 };
 
-const UPDATED = 'December 1, 2026';
+const UPDATED = 'December 12, 2026';
 
 export default function LegalPage() {
   return (
@@ -123,7 +123,8 @@ export default function LegalPage() {
           <p>
             To generate a summary, the content you upload (PDF text or file, video captions, and
             on Ozet Plus also photos of your notes) is sent to our summarization model provider for
-            the duration of that request. The subprocessors we use are:
+            the duration of that request. If you ask for exam questions, the summary text is also sent
+            to the same provider (Anthropic). The subprocessors we use are:
           </p>
           <ul>
             <li>
